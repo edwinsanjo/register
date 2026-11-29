@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "edwinsanjo",
-        "email": "edwinsanjosoji@gmail.com"
-    },
-    "records": {
+  "owner": {
+    "username": "edwinsanjo",
+    "email": "edwinsanjosoji@gmail.com"
+  },
+  "records": {
     "NS": [
       "dalary.ns.cloudflare.com",
       "miles.ns.cloudflare.com"
